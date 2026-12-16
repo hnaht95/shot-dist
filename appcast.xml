@@ -3,12 +3,11 @@
     <channel>
         <title>Shot</title>
         <item>
-            <title>0.9.16</title>
-            <pubDate>Fri, 27 Nov 2026 16:01:48 +0700</pubDate>
-            <sparkle:version>289</sparkle:version>
-            <sparkle:shortVersionString>0.9.16</sparkle:shortVersionString>
+            <title>0.9.17</title>
+            <pubDate>Wed, 16 Dec 2026 20:36:22 +0700</pubDate>
+            <sparkle:version>293</sparkle:version>
+            <sparkle:shortVersionString>0.9.17</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<meta charset="utf-8">
 <style>
 :root { color-scheme: light dark; }
@@ -36,10 +35,10 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<p>Đọc chữ trong ảnh ổn định hơn, bảng lịch sử không còn giữ bàn phím.</p>
-<ul><li><strong>Đọc chữ trong ảnh</strong>: sửa lỗi đọc sai dấu tiếng Việt hoặc không đọc được sau khi máy dọn ổ đĩa trong lúc Shot đang chạy. Giờ Shot tự đọc lại cho đúng ngay lần đó, rồi tự làm mới khi bạn không dùng.</li><li><strong>Bảng lịch sử</strong>: kéo ảnh từ bảng vào ô chat xong là gõ được ngay, không cần đóng bảng.</li></ul>
+<p>Dịch chữ vừa đọc trong ảnh, chạy được trên Mac Intel, và chữ trong khung giữ nguyên dáng khi đổi cỡ.</p>
+<ul><li><strong>Dịch chữ</strong>: sau khi đọc chữ trong ảnh, bấm dịch để xem ngay bản dịch tại chỗ; bấm lần nữa là về chữ gốc. Sao chép lấy đúng bản đang hiện.</li><li><strong>Chữ trong khung</strong>: tăng hay giảm cỡ chữ thì cả khung phóng to, thu nhỏ theo, không còn bị xuống dòng lung tung.</li><li><strong>Bảng lịch sử</strong>: nhấn Esc để bỏ chọn những ảnh đang chọn.</li><li><strong>Mac Intel</strong>: Shot giờ chạy được trên cả Mac Apple silicon lẫn Mac Intel.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/shot-dist/releases/download/v0.9.16/Shot-0.9.16.zip" length="5057113" type="application/octet-stream" sparkle:edSignature="G5ye6rYVXJ2cMBDrKrM4pLFvPBw7YwdqGEUNv5HB3JNTgkCUupB7eNU4+2uh6lgRMrE/ekwu0Gu86aY1BGzQAg=="/>
+            <enclosure url="https://github.com/hnaht95/shot-dist/releases/download/v0.9.17/Shot-0.9.17.zip" length="8978374" type="application/octet-stream" sparkle:edSignature="vfgJlewYhPx3SjRrx3XcUPex0OEgohKpPCwubAmNUB4A4Rhb8TLyDc4FVebXMz+cB2BJ9SCWpAOI/+cAF9LHBg=="/>
         </item>
     </channel>
 </rss>
