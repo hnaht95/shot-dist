@@ -3,10 +3,10 @@
     <channel>
         <title>Shot</title>
         <item>
-            <title>0.9.17</title>
-            <pubDate>Wed, 16 Dec 2026 20:36:22 +0700</pubDate>
-            <sparkle:version>293</sparkle:version>
-            <sparkle:shortVersionString>0.9.17</sparkle:shortVersionString>
+            <title>0.9.18</title>
+            <pubDate>Fri, 18 Dec 2026 10:33:11 +0700</pubDate>
+            <sparkle:version>295</sparkle:version>
+            <sparkle:shortVersionString>0.9.18</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<meta charset="utf-8">
 <style>
@@ -35,10 +35,10 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<p>Dịch chữ vừa đọc trong ảnh, chạy được trên Mac Intel, và chữ trong khung giữ nguyên dáng khi đổi cỡ.</p>
-<ul><li><strong>Dịch chữ</strong>: sau khi đọc chữ trong ảnh, bấm dịch để xem ngay bản dịch tại chỗ; bấm lần nữa là về chữ gốc. Sao chép lấy đúng bản đang hiện.</li><li><strong>Chữ trong khung</strong>: tăng hay giảm cỡ chữ thì cả khung phóng to, thu nhỏ theo, không còn bị xuống dòng lung tung.</li><li><strong>Bảng lịch sử</strong>: nhấn Esc để bỏ chọn những ảnh đang chọn.</li><li><strong>Mac Intel</strong>: Shot giờ chạy được trên cả Mac Apple silicon lẫn Mac Intel.</li></ul>
+<p>Chọn được tiếng chụp, và dùng được phím Space để sao chép trong trình sửa.</p>
+<ul><li><strong>Tiếng chụp</strong>: ngoài Pop, giờ chọn được tiếng chụp màn hình gốc của macOS, tiếng màn trập máy ảnh hoặc Tink, ở tab Sau khi chụp. Chọn tiếng nào nghe thử ngay tiếng đó.</li><li><strong>Phím trong trình sửa</strong>: Sao chép và Sao chép &amp; Đóng giờ đặt được phím Space bấm một mình. Đang gõ chữ thì Space vẫn là dấu cách.</li><li><strong>Phím F</strong>: không còn đặt được phím F bấm một mình cho trình sửa, vì trên MacBook đó là phím chỉnh độ sáng, âm lượng nếu không giữ Fn.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/shot-dist/releases/download/v0.9.17/Shot-0.9.17.zip" length="8978374" type="application/octet-stream" sparkle:edSignature="vfgJlewYhPx3SjRrx3XcUPex0OEgohKpPCwubAmNUB4A4Rhb8TLyDc4FVebXMz+cB2BJ9SCWpAOI/+cAF9LHBg=="/>
+            <enclosure url="https://github.com/hnaht95/shot-dist/releases/download/v0.9.18/Shot-0.9.18.zip" length="9041278" type="application/octet-stream" sparkle:edSignature="vh6oQ4rvlRVhZQCqt6Rh/NK4tMAjJXwjzOvJQgaEDnOLDC2i2Gw6tYm7GFggNX5cCr8JJZW1ZCcR0IuUCpPwDA=="/>
         </item>
     </channel>
 </rss>
