@@ -3,10 +3,10 @@
     <channel>
         <title>Shot</title>
         <item>
-            <title>0.9.18</title>
-            <pubDate>Fri, 18 Dec 2026 10:33:11 +0700</pubDate>
-            <sparkle:version>295</sparkle:version>
-            <sparkle:shortVersionString>0.9.18</sparkle:shortVersionString>
+            <title>0.9.19</title>
+            <pubDate>Sat, 19 Dec 2026 22:40:17 +0700</pubDate>
+            <sparkle:version>298</sparkle:version>
+            <sparkle:shortVersionString>0.9.19</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<meta charset="utf-8">
 <style>
@@ -35,10 +35,10 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<p>Chọn được tiếng chụp, và dùng được phím Space để sao chép trong trình sửa.</p>
-<ul><li><strong>Tiếng chụp</strong>: ngoài Pop, giờ chọn được tiếng chụp màn hình gốc của macOS, tiếng màn trập máy ảnh hoặc Tink, ở tab Sau khi chụp. Chọn tiếng nào nghe thử ngay tiếng đó.</li><li><strong>Phím trong trình sửa</strong>: Sao chép và Sao chép &amp; Đóng giờ đặt được phím Space bấm một mình. Đang gõ chữ thì Space vẫn là dấu cách.</li><li><strong>Phím F</strong>: không còn đặt được phím F bấm một mình cho trình sửa, vì trên MacBook đó là phím chỉnh độ sáng, âm lượng nếu không giữ Fn.</li></ul>
+<p>Không mất nét vẽ dở khi chụp ảnh mới, và chọn nhiều ảnh trong Lịch sử mà không lo bấm nhầm nút Xoá.</p>
+<ul><li><strong>Trình sửa</strong>: đang vẽ dở mà chụp hoặc mở ảnh khác, ảnh cũ được tự lưu cùng những gì đã vẽ. Chữ đang gõ dở cũng vào ảnh khi bấm Chép, Xong, Lưu thành, Chia sẻ hay Ghim.</li><li><strong>Làm mờ và che ô vuông</strong>: sửa lỗi khi chụp cửa sổ có lề, vùng che vẽ thật nhanh lúc vừa chụp xong có thể không che gì trong ảnh lưu ra.</li><li><strong>Giữ Cmd trong Lịch sử chụp</strong>: khi giữ Cmd để chọn nhiều ảnh, các nút trên ảnh và nút Xoá hết mờ đi và không bấm được, nên không còn xoá nhầm. Thả Cmd ra là dùng lại như thường.</li><li><strong>Ảnh mở từ Finder</strong>: nút trên thẻ trong Lịch sử giờ chỉ bỏ ảnh khỏi danh sách, tệp vẫn ở nguyên chỗ cũ.</li><li><strong>Xoá hết trong Lịch sử</strong>: ảnh nào không chuyển vào Thùng rác được thì ở lại danh sách và có thông báo.</li><li><strong>Cắt ảnh</strong>: các số đếm còn lại tự dồn cho liền nhau. Vùng làm nổi bật bị cắt mất hẳn không còn làm tối cả ảnh.</li><li><strong>Số và ghi chú</strong>: Cmd-click chọn cả số lẫn ghi chú của nó cùng lúc.</li><li><strong>Sửa lỗi khác</strong>: Lịch sử chụp không còn tự đóng khi mở lại nhanh, ảnh có độ phân giải in ấn mở ra với nét vẽ đúng cỡ, và bản dịch không còn ghi đè chữ vừa sửa.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/shot-dist/releases/download/v0.9.18/Shot-0.9.18.zip" length="9041278" type="application/octet-stream" sparkle:edSignature="vh6oQ4rvlRVhZQCqt6Rh/NK4tMAjJXwjzOvJQgaEDnOLDC2i2Gw6tYm7GFggNX5cCr8JJZW1ZCcR0IuUCpPwDA=="/>
+            <enclosure url="https://github.com/hnaht95/shot-dist/releases/download/v0.9.19/Shot-0.9.19.zip" length="9088467" type="application/octet-stream" sparkle:edSignature="f/7lehPF1vk2qllSzmdnPGMfuGQFSoUFeVURRvyo6j9xn1ffVxB+zNetkrco3IUauNxPkpp8xDmPo0X7kmozCw=="/>
         </item>
     </channel>
 </rss>
