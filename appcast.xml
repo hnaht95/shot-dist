@@ -3,10 +3,10 @@
     <channel>
         <title>Shot</title>
         <item>
-            <title>0.9.19</title>
-            <pubDate>Sat, 19 Dec 2026 22:40:17 +0700</pubDate>
-            <sparkle:version>298</sparkle:version>
-            <sparkle:shortVersionString>0.9.19</sparkle:shortVersionString>
+            <title>0.9.20</title>
+            <pubDate>Sun, 20 Dec 2026 01:00:53 +0700</pubDate>
+            <sparkle:version>300</sparkle:version>
+            <sparkle:shortVersionString>0.9.20</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<meta charset="utf-8">
 <style>
@@ -35,10 +35,10 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<p>Không mất nét vẽ dở khi chụp ảnh mới, và chọn nhiều ảnh trong Lịch sử mà không lo bấm nhầm nút Xoá.</p>
-<ul><li><strong>Trình sửa</strong>: đang vẽ dở mà chụp hoặc mở ảnh khác, ảnh cũ được tự lưu cùng những gì đã vẽ. Chữ đang gõ dở cũng vào ảnh khi bấm Chép, Xong, Lưu thành, Chia sẻ hay Ghim.</li><li><strong>Làm mờ và che ô vuông</strong>: sửa lỗi khi chụp cửa sổ có lề, vùng che vẽ thật nhanh lúc vừa chụp xong có thể không che gì trong ảnh lưu ra.</li><li><strong>Giữ Cmd trong Lịch sử chụp</strong>: khi giữ Cmd để chọn nhiều ảnh, các nút trên ảnh và nút Xoá hết mờ đi và không bấm được, nên không còn xoá nhầm. Thả Cmd ra là dùng lại như thường.</li><li><strong>Ảnh mở từ Finder</strong>: nút trên thẻ trong Lịch sử giờ chỉ bỏ ảnh khỏi danh sách, tệp vẫn ở nguyên chỗ cũ.</li><li><strong>Xoá hết trong Lịch sử</strong>: ảnh nào không chuyển vào Thùng rác được thì ở lại danh sách và có thông báo.</li><li><strong>Cắt ảnh</strong>: các số đếm còn lại tự dồn cho liền nhau. Vùng làm nổi bật bị cắt mất hẳn không còn làm tối cả ảnh.</li><li><strong>Số và ghi chú</strong>: Cmd-click chọn cả số lẫn ghi chú của nó cùng lúc.</li><li><strong>Sửa lỗi khác</strong>: Lịch sử chụp không còn tự đóng khi mở lại nhanh, ảnh có độ phân giải in ấn mở ra với nét vẽ đúng cỡ, và bản dịch không còn ghi đè chữ vừa sửa.</li></ul>
+<p>Giữ Cmd rồi kéo chuột để chọn nhanh nhiều ảnh trong Lịch sử chụp.</p>
+<ul><li><strong>Chọn nhiều ảnh liền nhau</strong>: trong Lịch sử chụp, giữ Cmd, nhấn giữ một ảnh rồi kéo lên hoặc xuống, các ảnh kéo qua đều được chọn. Kéo ngược lại thì bỏ bớt, kéo tới sát mép thì danh sách tự cuộn để chọn tiếp.</li><li><strong>Kéo ảnh ra ngoài</strong>: thả Cmd rồi kéo một ảnh đã chọn, cả nhóm đi cùng sang ứng dụng khác. Giữ Cmd mà kéo thì giờ luôn là chọn ảnh.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/shot-dist/releases/download/v0.9.19/Shot-0.9.19.zip" length="9088467" type="application/octet-stream" sparkle:edSignature="f/7lehPF1vk2qllSzmdnPGMfuGQFSoUFeVURRvyo6j9xn1ffVxB+zNetkrco3IUauNxPkpp8xDmPo0X7kmozCw=="/>
+            <enclosure url="https://github.com/hnaht95/shot-dist/releases/download/v0.9.20/Shot-0.9.20.zip" length="9100701" type="application/octet-stream" sparkle:edSignature="0/NO1qyUw/uxZUpAcSmOSvsW1QqgT4gqGmNclO5cH4Ro43lsgxa6sUoQBzKunc6ZGQDSDTtA3YxM5ejinDVZAQ=="/>
         </item>
     </channel>
 </rss>
