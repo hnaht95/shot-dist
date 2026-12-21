@@ -3,10 +3,10 @@
     <channel>
         <title>Shot</title>
         <item>
-            <title>0.9.20</title>
-            <pubDate>Sun, 20 Dec 2026 01:00:53 +0700</pubDate>
-            <sparkle:version>300</sparkle:version>
-            <sparkle:shortVersionString>0.9.20</sparkle:shortVersionString>
+            <title>0.9.21</title>
+            <pubDate>Mon, 21 Dec 2026 17:40:02 +0700</pubDate>
+            <sparkle:version>306</sparkle:version>
+            <sparkle:shortVersionString>0.9.21</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<meta charset="utf-8">
 <style>
@@ -35,10 +35,10 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<p>Giữ Cmd rồi kéo chuột để chọn nhanh nhiều ảnh trong Lịch sử chụp.</p>
-<ul><li><strong>Chọn nhiều ảnh liền nhau</strong>: trong Lịch sử chụp, giữ Cmd, nhấn giữ một ảnh rồi kéo lên hoặc xuống, các ảnh kéo qua đều được chọn. Kéo ngược lại thì bỏ bớt, kéo tới sát mép thì danh sách tự cuộn để chọn tiếp.</li><li><strong>Kéo ảnh ra ngoài</strong>: thả Cmd rồi kéo một ảnh đã chọn, cả nhóm đi cùng sang ứng dụng khác. Giữ Cmd mà kéo thì giờ luôn là chọn ảnh.</li></ul>
+<p>Ảnh ghim gọn và dễ nhìn hơn, thẻ ảnh trượt vào mượt hơn, và chọn nhiều thẻ ảnh bằng Cmd như trong Lịch sử chụp.</p>
+<ul><li><strong>Ảnh ghim</strong>: nút khoá chuyển sang góc trên trái, nút đóng sang góc trên phải, cả hai lùi vào trong một chút. Nền hai nút là kính mờ, đổi màu theo ảnh phía sau nên luôn dễ nhìn, và sáng dần lên khi rê chuột vào. Bốn góc dùng nét cong thay cho hình tam giác, nét to lên khi rê chuột vào góc. Con trỏ giờ là mũi tên thường, không còn bàn tay.</li><li><strong>Thu phóng ảnh ghim</strong>: kéo góc để phóng to thu nhỏ không còn làm nút khoá, nút đóng và số % biến mất.</li><li><strong>Trình sửa</strong>: góc dưới phải của cửa sổ dùng nét cong thay cho hình tam giác, nét to lên khi rê chuột vào.</li><li><strong>Thẻ ảnh</strong>: trượt vào mượt hơn, hết vệt sáng ở bốn góc, và có viền nhẹ để ảnh vừa chụp không lẫn vào nền phía dưới.</li><li><strong>Chọn nhiều thẻ ảnh</strong>: giữ Cmd khi rê lên các thẻ, các nút trên thẻ mờ đi. Cmd-click để chọn từng thẻ, giữ Cmd rồi kéo lên hoặc xuống để chọn nhiều thẻ liền nhau, kéo sang ngang để thả cả nhóm vào ứng dụng khác.</li><li><strong>Lịch sử chụp</strong>: giữ Cmd rồi kéo ảnh sang ngang giờ thả được vào ứng dụng khác.</li><li><strong>Cập nhật</strong>: Shot chỉ tự kiểm tra bản mới vào buổi tối, từ 19 đến 23 giờ, để thông báo không hiện lên giữa giờ làm việc. Bấm "Kiểm tra cập nhật" thì vẫn kiểm tra ngay.</li><li><strong>Sửa lỗi khác</strong>: ảnh trong thư mục của Shot không bị xoá hẳn, trình sửa mở lại trên ảnh chưa ghi xong vẫn giữ nét vẽ, bấm Xong mà lưu không được thì ảnh được giữ ở chỗ khác kèm thông báo, thẻ ảnh không còn đứng mãi không tự đóng, và lỗi khi quay màn hình giờ có báo.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/shot-dist/releases/download/v0.9.20/Shot-0.9.20.zip" length="9100701" type="application/octet-stream" sparkle:edSignature="0/NO1qyUw/uxZUpAcSmOSvsW1QqgT4gqGmNclO5cH4Ro43lsgxa6sUoQBzKunc6ZGQDSDTtA3YxM5ejinDVZAQ=="/>
+            <enclosure url="https://github.com/hnaht95/shot-dist/releases/download/v0.9.21/Shot-0.9.21.zip" length="9247401" type="application/octet-stream" sparkle:edSignature="qq3N1Q3ZO/gwHSLus1ylkeXKkIYZw9i2dkT0sMSGcFMWdSBpc4DPrFPD9+bVRTL0yURQGWsJ8s61aUQwwsJiBg=="/>
         </item>
     </channel>
 </rss>
